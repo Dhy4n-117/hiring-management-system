@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HR Login – HireFlow</title>
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="/admin/css/admin.css" />
+</head>
+
+<body>
+    <div class="login-page">
+        <div class="login-card animate-in">
+            <div class="logo-icon">🔐</div>
+            <h2>HR Admin Login</h2>
+            <p class="subtitle">Sign in to manage hiring</p>
+
+            <div id="alertBox"></div>
+
+            <form id="loginForm">
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" id="email" placeholder="admin@hire.com" required />
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" id="password" placeholder="••••••••" required />
+                </div>
+                <button type="submit" class="btn btn-primary" id="loginBtn" style="width: 100%; margin-top: 0.5rem;">
+                    Sign In
+                </button>
+            </form>
+
+            <p style="margin-top: 1.5rem; font-size: 0.82rem; color: var(--text-muted);">
+                <a href="/">← Back to Job Listings</a>
+            </p>
+        </div>
+    </div>
+
+    <script src="/admin/js/auth.js"></script>
+</body>
+
+</html>

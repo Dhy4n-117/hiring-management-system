@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Explore open positions and join our team. Browse jobs by department and location." />
+  <title>Careers – Hiring Management System</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-brand">
+        <span class="logo-icon">💼</span>
+        HireFlow
+      </a>
+      <div class="navbar-links">
+        <a href="/" class="active">Jobs</a>
+        <a href="/admin/login.html">HR Login</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Find Your Next Opportunity</h1>
+    <p>Explore open roles across our teams. We're looking for talented people to help us build the future.</p>
+  </section>
+
+  <!-- Filters -->
+  <div class="filters">
+    <div class="filter-group">
+      <label>Department</label>
+      <select id="filterDepartment">
+        <option value="">All Departments</option>
+      </select>
+    </div>
+    <div class="filter-group">
+      <label>Location</label>
+      <select id="filterLocation">
+        <option value="">All Locations</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- Jobs -->
+  <div class="container">
+    <div id="jobsContainer" class="jobs-grid">
+      <div class="loader"><div class="spinner"></div></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    &copy; 2026 HireFlow. All rights reserved.
+  </footer>
+
+  <script src="/js/jobs.js"></script>
+</body>
+</html>
